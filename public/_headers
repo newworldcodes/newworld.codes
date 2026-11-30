@@ -32,9 +32,3 @@
   Content-Type: image/png
 /apple-icon
   Content-Type: image/png
-
-# Throwaway pages for testing native app install banners and deep links.
-/install-test/*
-  X-Robots-Tag: noindex, nofollow
-/install-test/*.webmanifest
-  Content-Type: application/manifest+json
