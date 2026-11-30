@@ -47,8 +47,9 @@ export async function generateMetadata({
 		alternates: { canonical: url },
 		openGraph: { title, description: p.summary, url, type: "website" },
 		twitter: { card: "summary_large_image", title, description: p.summary },
-		// Smart App Banner in Safari, once the listing is live.
-		...(p.appStoreId ? { itunes: { appId: p.appStoreId } } : {}),
+		// Smart App Banner in Safari, once the listing is live. "Open" hands the
+		// installed app this page's URL.
+		...(p.appStoreId ? { itunes: { appId: p.appStoreId, appArgument: url } } : {}),
 	};
 }
 
