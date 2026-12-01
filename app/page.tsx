@@ -1,6 +1,6 @@
 import Link from "next/link";
 import { openSource } from "./open-source";
-import ProductRow from "./product-row";
+import ProductsSection from "./products-section";
 import { products } from "./products";
 import SectionLabel from "./section-label";
 import {
@@ -77,7 +77,6 @@ const faqs = [
 
 export default function Home() {
 	const live = products.filter((p) => p.status === "live").length;
-	const platforms = [...new Set(products.flatMap((p) => p.platforms))];
 
 	return (
 		<>
@@ -123,18 +122,7 @@ export default function Home() {
 				</section>
 			</main>
 
-			{/* Products */}
-			<section id="products" className="scroll-mt-4 border-t border-border">
-				<div className="mx-auto w-full max-w-[1440px] px-4 md:px-12">
-					<div className="flex items-center justify-between py-3.5 md:py-4.5">
-						<SectionLabel title="Products" count={products.length} />
-						<p className="type-micro hidden text-slate md:block">{platforms.join(" · ")}</p>
-					</div>
-					{products.map((p) => (
-						<ProductRow key={p.slug} product={p} />
-					))}
-				</div>
-			</section>
+			<ProductsSection />
 
 			{/* Open source */}
 			<section id="open-source" className="scroll-mt-4 border-t border-border">
