@@ -52,6 +52,7 @@ const operatingSystems: Record<string, string> = {
 	"Apple Watch": "watchOS",
 	Mac: "macOS",
 	Android: "Android",
+	"Wear OS": "Wear OS",
 };
 
 /** A product as a schema.org SoftwareApplication. */

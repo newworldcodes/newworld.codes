@@ -9,7 +9,7 @@
 
 export type Status = "live" | "review" | "development";
 
-export type Platform = "iPhone" | "iPad" | "Apple Watch" | "Mac" | "Android";
+export type Platform = "iPhone" | "iPad" | "Apple Watch" | "Mac" | "Android" | "Wear OS";
 
 export type Product = {
 	slug: string;
@@ -142,17 +142,20 @@ export const products: Product[] = [
 	{
 		slug: "pacer",
 		name: "Pacer",
-		tagline: "A running cadence metronome for iPhone and Apple Watch.",
+		tagline: "A running cadence metronome for iPhone, Apple Watch and Android.",
 		summary:
-			"Pacer keeps your running cadence steady with a click and a haptic tap at the steps per minute you choose. It plays over your music or podcasts without pausing them, and keeps time on your wrist with Apple Watch.",
+			"Pacer keeps your running cadence steady with a click and a haptic tap at the steps per minute you choose. It plays over your music or podcasts without pausing them, and keeps time on your wrist with Apple Watch or Wear OS.",
 		status: "live",
-		platforms: ["iPhone", "Apple Watch"],
-		price: { amount: "0.99", currency: "GBP" },
+		platforms: ["iPhone", "Apple Watch", "Android", "Wear OS"],
+		price: { amount: "1.99", currency: "GBP" },
 		appStoreId: "6802674068",
 		// No storefront in the path, so visitors land in their own country's store.
 		appStoreUrl: "https://apps.apple.com/app/pacer-run-cadence/id6802674068",
+		// The Android app is built but its Play listing isn't public yet. Set
+		// googlePlayId: "codes.newworld.pacer" once it is, to show the badge.
 		category: "HealthApplication",
-		requirements: "iOS 26.5 or later · watchOS 26.5 or later",
+		requirements:
+			"iOS 26.5 or later · watchOS 26.5 or later · Android 8.0 or later · Wear OS 3 or later",
 		accent: "#f97316",
 		features: [
 			{
@@ -161,7 +164,7 @@ export const products: Product[] = [
 			},
 			{
 				title: "Plays over your music",
-				body: "The click mixes with Apple Music, Spotify or a podcast instead of pausing it, and has its own volume.",
+				body: "The click mixes with Apple Music, Spotify, YouTube Music or a podcast instead of pausing it, and has its own volume.",
 			},
 			{
 				title: "Feel the beat",
@@ -169,7 +172,7 @@ export const products: Product[] = [
 			},
 			{
 				title: "On your wrist",
-				body: "The Apple Watch app keeps tapping with your wrist down, and stays in sync with your iPhone: change the pace on one and the other follows.",
+				body: "The Apple Watch and Wear OS apps keep tapping with your wrist down, and stay in sync with your phone: change the pace on one and the other follows.",
 			},
 			{
 				title: "Know what to aim for",
@@ -190,13 +193,21 @@ export const products: Product[] = [
 				a: "Yes. The Apple Watch app taps on every beat, keeps running with your wrist down, and syncs pace, volume and start and stop with your iPhone.",
 			},
 			{
+				q: "Is Pacer on Android?",
+				a: "Yes. Pacer runs on Android phones and Wear OS watches, with the same cadence range, presets and sounds. On Android the haptic tap keeps going in your pocket with the screen off.",
+			},
+			{
 				q: "What cadence should I run at?",
 				a: "Many runners aim for around 170 to 180 steps per minute, but the right number depends on you. Pacer's presets of 160, 170 and 180 are a starting point.",
 			},
 		],
 		privacy:
-			"Pacer collects no data. It needs no account, has no analytics, and your iPhone and Apple Watch talk to each other directly.",
-		dateModified: "2026-11-19",
+			"Pacer collects no data. It needs no account, has no analytics, and your phone and watch share only your settings, through Apple's or Google's own watch connection.",
+		screenshot: {
+			src: "/pacer/header.jpg",
+			alt: "Pacer on Android, iPhone and Apple Watch, each showing 170 steps per minute, beside the gold running-figure icon on a navy background.",
+		},
+		dateModified: "2026-12-10",
 	},
 	{
 		slug: "sway",

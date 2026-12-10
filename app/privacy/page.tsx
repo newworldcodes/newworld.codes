@@ -73,10 +73,12 @@ export default function PrivacyPolicy() {
 						<h3 id="pacer">Pacer</h3>
 						<p>
 							Pacer collects no personal data. Your chosen cadence, volume and
-							haptic setting stay on your device. When you use Pacer on
-							iPhone and Apple Watch together, the two devices exchange those
-							settings directly through Apple&apos;s Watch Connectivity framework.
-							That information is not sent to us or to any third party.
+							haptic setting stay on your device. When you use Pacer on a phone
+							and a watch together, the two exchange those settings: on iPhone
+							and Apple Watch through Apple&apos;s Watch Connectivity framework, and
+							on Android and Wear OS through Google Play services&apos; Wearable
+							Data Layer. That information is not sent to us or to any other
+							third party.
 						</p>
 
 						<h3 id="sway">Sway</h3>
