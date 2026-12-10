@@ -72,9 +72,13 @@ export const products: Product[] = [
 		faqs: [],
 		privacy:
 			"Songs stay on your device. The apps send crash reports and install attribution, and purchases go through RevenueCat, Apple and Google. Full detail is in Melodist Studio's own privacy policy.",
+		screenshot: {
+			src: "/melodist-studio/header.jpg",
+			alt: "Melodist Composer on iPhone: the song list, a song's tracks and the tab editor, beside the Melodist wave icon on a deep indigo background.",
+		},
 		privacyUrl: "https://melodist.studio/privacy",
 		termsUrl: "https://melodist.studio/terms",
-		dateModified: "2026-11-19",
+		dateModified: "2026-12-10",
 	},
 	{
 		slug: "md-book",
