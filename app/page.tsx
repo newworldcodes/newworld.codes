@@ -47,7 +47,7 @@ const principles = [
 const faqs = [
 	{
 		q: "What is New World Code?",
-		a: "New World Code Ltd is an independent software company in the United Kingdom. It makes apps for iPhone, iPad, Apple Watch, Mac and Android, including Melodist Studio, Pacer and MD Book.",
+		a: "New World Code Ltd is an independent software company in the United Kingdom. It makes apps for iPhone, iPad, Apple Watch, Mac and Android, including Melodist Studio, Pacer, Sway and MD Book.",
 	},
 	{
 		q: "Who runs New World Code?",
@@ -59,7 +59,7 @@ const faqs = [
 	},
 	{
 		q: "Do New World Code apps collect my data?",
-		a: "As little as possible. Pacer and MD Book collect no data at all. Melodist Studio's apps keep your songs on your device and only send crash reports, install attribution and purchase records. The privacy policy has the detail.",
+		a: "As little as possible. Pacer, Sway and MD Book collect no data at all. Melodist Studio's apps keep your songs on your device and only send crash reports, install attribution and purchase records. The privacy policy has the detail.",
 	},
 	{
 		q: "How do I get support for an app?",

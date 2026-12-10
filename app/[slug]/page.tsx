@@ -1,4 +1,5 @@
 import type { Metadata } from "next";
+import Image from "next/image";
 import Link from "next/link";
 import { notFound } from "next/navigation";
 import {
@@ -130,6 +131,19 @@ export default async function ProductPage({
 						</div>
 					</dl>
 				</section>
+				{p.screenshot && (
+					<figure className="mb-10 overflow-hidden rounded-md border border-border bg-surface-alt md:mb-20">
+						<Image
+							src={p.screenshot.src}
+							alt={p.screenshot.alt}
+							width={2400}
+							height={1350}
+							priority
+							sizes="(min-width: 1440px) 1344px, 100vw"
+							className="h-auto w-full"
+						/>
+					</figure>
+				)}
 			</main>
 
 			{/* Features */}

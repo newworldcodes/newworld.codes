@@ -12,7 +12,7 @@ import {
 } from "../structured-data";
 
 const description =
-	"New World Code Ltd is an independent UK software company founded by Dave Mackintosh, an engineer and engineering manager with more than 20 years' experience. It makes Melodist Studio, Pacer and MD Book.";
+	"New World Code Ltd is an independent UK software company founded by Dave Mackintosh, an engineer and engineering manager with more than 20 years' experience. It makes Melodist Studio, Pacer, Sway and MD Book.";
 
 export const metadata: Metadata = {
 	title: "About New World Code and Dave Mackintosh",

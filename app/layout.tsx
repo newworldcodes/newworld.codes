@@ -32,7 +32,7 @@ const jetbrainsMono = JetBrains_Mono({
 const themeScript = `try{var t=localStorage.getItem("theme");if(t==="dark"||t==="light"){document.documentElement.dataset.theme=t}}catch(e){}`;
 
 const description =
-	"New World Code Ltd is an independent UK software company making apps for iPhone, iPad, Apple Watch, Mac and Android, including Melodist Studio, Pacer and MD Book.";
+	"New World Code Ltd is an independent UK software company making apps for iPhone, iPad, Apple Watch, Mac and Android, including Melodist Studio, Pacer, Sway and MD Book.";
 
 export const metadata: Metadata = {
 	title: {

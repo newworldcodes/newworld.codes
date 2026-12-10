@@ -198,6 +198,74 @@ export const products: Product[] = [
 			"Pacer collects no data. It needs no account, has no analytics, and your iPhone and Apple Watch talk to each other directly.",
 		dateModified: "2026-11-19",
 	},
+	{
+		slug: "sway",
+		name: "Sway",
+		tagline: "Bilateral light, soothing sound and breath, for when your body needs to settle.",
+		summary:
+			"Sway is a quiet place to slow down on iPhone and Apple Watch. A soft light eases from side to side, a warm binaural drone hums beneath it, and a breath pacer slows you down, with every change fading in rather than snapping. Everything stays on your devices.",
+		status: "review",
+		platforms: ["iPhone", "Apple Watch"],
+		price: { amount: "2.99", currency: "GBP" },
+		category: "HealthApplication",
+		requirements: "iOS 18 or later · watchOS 11 or later",
+		accent: "#a8c7b8",
+		features: [
+			{
+				title: "Bilateral light",
+				body: "A glowing orb eases left and right at the pace you choose. Use sets to follow it for 30 to 60 seconds, let it fade, and tap to bring it back when you're ready.",
+			},
+			{
+				title: "Sound that fits",
+				body: "Pick a key and a mode, from warm and grounded to open and bright. A binaural drone, a deep bass note, overtones and a soft arpeggio all follow, drifting from ear to ear in time with the light.",
+			},
+			{
+				title: "Breath pacer",
+				body: "A calm guide at around five and a half breaths a minute, on its own or woven into a session.",
+			},
+			{
+				title: "Pull me back",
+				body: "One tap slows the light, lowers the sound and eases your breath, all together and all gradually.",
+			},
+			{
+				title: "On your wrist",
+				body: "Follow the light or the breath on Apple Watch. If you choose, Sway can notice when your heart rate rises while you're resting and gently offer to pull you back. Every threshold is yours to tune.",
+			},
+			{
+				title: "No jolts",
+				body: "Every change fades. Nothing stops suddenly, snaps or flashes at you, so it never pulls you out of where you are.",
+			},
+		],
+		faqs: [
+			{
+				q: "What is Sway?",
+				a: "Sway is an iPhone and Apple Watch app for slowing down. It combines a slow side-to-side light, a soft layered sound and a breath pacer, which you can use together or on their own.",
+			},
+			{
+				q: "Do I need headphones?",
+				a: "They're recommended. Sway's binaural drone plays a slightly different tone in each ear, and the arpeggio moves between ears with the light, which only comes across fully on headphones.",
+			},
+			{
+				q: "Does Sway work with Apple Health?",
+				a: "Yes. With your permission it reads heart rate, heart rate variability, resting heart rate and respiratory rate to learn your resting range, and the watch app can save your time as Mindful Minutes. That data never leaves your devices.",
+			},
+			{
+				q: "What is flicker mode?",
+				a: "An optional mode that gently pulses the phone's light through closed eyes, between 3 and 12 times a second. It is off by default and comes with a photosensitivity note, because flashing light isn't suitable for people with photosensitive epilepsy.",
+			},
+			{
+				q: "Is Sway a treatment or a therapy?",
+				a: "No. Sway is a personal wellbeing tool, not a medical device. It doesn't diagnose or treat anything and isn't a substitute for professional care.",
+			},
+		],
+		privacy:
+			"Sway collects no data. It has no account, no analytics and no network access, and the Apple Health data it reads never leaves your iPhone and Apple Watch.",
+		screenshot: {
+			src: "/sway/header.jpg",
+			alt: "Sway on iPhone: the home screen, a session with the bilateral light and the pre-session settings, on a dark night-blue background.",
+		},
+		dateModified: "2026-12-10",
+	},
 ];
 
 export function product(slug: string) {

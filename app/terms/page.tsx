@@ -3,11 +3,11 @@ import Link from "next/link";
 import DocHeader from "../doc-header";
 import { breadcrumb, documentPage, EMAIL, jsonLdProps, LEGAL_NAME, SITE } from "../structured-data";
 
-const UPDATED = "2026-11-19";
-const UPDATED_LABEL = "19 November 2026";
+const UPDATED = "2026-12-10";
+const UPDATED_LABEL = "10 December 2026";
 
 const description =
-	"The terms for using apps from New World Code Ltd, including Pacer and MD Book: your licence, purchases and subscriptions through Apple and Google, refunds, your content, liability and governing law.";
+	"The terms for using apps from New World Code Ltd, including Pacer, Sway and MD Book: your licence, purchases and subscriptions through Apple and Google, refunds, your content, liability and governing law.";
 
 export const metadata: Metadata = {
 	title: "Terms of Use",
@@ -168,6 +168,14 @@ export default function Terms() {
 							medical, fitness or professional advice. Use your own judgement, and
 							speak to a qualified professional before changing how you exercise if
 							you have any health concerns.
+						</p>
+						<p>
+							Sway is a personal wellbeing tool, not a medical device. It does not
+							diagnose, treat or prevent any condition and is not a substitute for
+							professional care. Its optional flicker mode uses flashing light and
+							is not suitable for anyone with photosensitive epilepsy, anyone whose
+							close family has had seizures, or anyone under 18. If you ever feel
+							unsafe, contact your local emergency services.
 						</p>
 					</section>
 

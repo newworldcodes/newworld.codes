@@ -50,7 +50,7 @@ ${oss}
 - [About](${SITE}/about): the company and its founder, Dave Mackintosh.
 - [Open source](${SITE}/open-source): the history of Multicolour and the design of Elp.
 - [Support](${SITE}/support): contact, purchases, refunds, subscriptions, bug reports.
-- [Privacy Policy](${SITE}/privacy): what each app collects. Pacer and MD Book collect no data; no app uses analytics.
+- [Privacy Policy](${SITE}/privacy): what each app collects. Pacer, Sway and MD Book collect no data; no app uses analytics.
 - [Terms of Use](${SITE}/terms): licence, purchases and subscriptions, refunds, liability, governing law (England and Wales).
 
 ## Facts

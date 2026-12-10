@@ -12,7 +12,7 @@ import {
 } from "../structured-data";
 
 const description =
-	"Get help with Melodist Studio, Pacer and MD Book: contact New World Code, restore purchases, request refunds, cancel subscriptions and report a bug.";
+	"Get help with Melodist Studio, Pacer, Sway and MD Book: contact New World Code, restore purchases, request refunds, cancel subscriptions and report a bug.";
 
 export const metadata: Metadata = {
 	title: "Support",
