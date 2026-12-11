@@ -4,7 +4,7 @@ import DocHeader from "../doc-header";
 import { breadcrumb, documentPage, EMAIL, jsonLdProps, LEGAL_NAME, SITE } from "../structured-data";
 
 const UPDATED = "2026-12-11";
-const UPDATED_LABEL = "10 December 2026";
+const UPDATED_LABEL = "11 December 2026";
 
 const description =
 	"How New World Code Ltd handles your information across its apps and this website. Pacer, Sway and MD Book collect no data; Melodist Studio's apps keep your songs on your device. No app uses analytics or sells data.";
@@ -103,7 +103,8 @@ export default function PrivacyPolicy() {
 							iPhone or in Health Connect on Android.
 						</p>
 						<p>
-							Health data is used only on your devices to run Sway. It is never
+							Health data is used only on your devices to run Sway (see{" "}
+							<a href="#health-data">Health data</a>). It is never
 							used for advertising, never shared, and never stored anywhere but
 							your phone, your watch, and Apple Health or Health Connect. Your
 							settings and your learned resting range stay on your devices. Your
@@ -144,6 +145,74 @@ export default function PrivacyPolicy() {
 						<p>
 							When we release a new App, we will add it to this policy before it is
 							available, including any third-party service it uses.
+						</p>
+					</section>
+
+					<section>
+						<h2 id="health-data">Health data (Apple Health and Health Connect)</h2>
+						<p>
+							Sway is currently our only App that uses health data. It asks for each
+							permission separately, works without any of them, and you can
+							withdraw a permission at any time.
+						</p>
+
+						<h3 id="health-connect">Health Connect (Android)</h3>
+						<p>With your permission, Sway on Android:</p>
+						<ul>
+							<li>
+								<strong>Reads resting heart rate, heart rate variability and
+								respiratory rate</strong>, averaged over the last 14 days, to work
+								out your usual resting range. This tunes when the watch offers to
+								pull you back. The phone shares these readings only with your own
+								watch.
+							</li>
+							<li>
+								<strong>Reads that data in the background</strong>, so the resting
+								range the watch uses stays up to date while the phone app is closed.
+							</li>
+							<li>
+								<strong>Writes mindfulness sessions</strong>, only if you turn on
+								the setting, to record the time you spent monitoring.
+							</li>
+						</ul>
+						<p>
+							On a Wear OS watch, Sway also reads your live heart rate from the
+							watch&apos;s sensor, only while you have started monitoring. It is
+							used on the watch and sent to your phone, and is not stored once the
+							session ends.
+						</p>
+						<p>
+							Use of information received from Health Connect will adhere to the{" "}
+							<a href="https://support.google.com/googleplay/android-developer/answer/12991134">
+								Health Connect Permissions policy
+							</a>
+							, including the Limited Use requirements. In particular, Sway uses
+							this data only to provide its features to you. It is never sent to us
+							or to anyone else, never sold, never used for advertising, credit or
+							insurance decisions, and never read by people. The Android app has no
+							internet permission, so it cannot send the data anywhere.
+						</p>
+
+						<h3 id="apple-health">Apple Health (iPhone and Apple Watch)</h3>
+						<p>
+							With your permission, Sway on iPhone reads heart rate, heart rate
+							variability, resting heart rate and respiratory rate to work out
+							your resting range, and Sway on Apple Watch reads live heart rate
+							while you are monitoring. If you turn on the setting, it saves your
+							monitoring time as Mindful Minutes. Data from Apple Health is never
+							used for advertising or sold, is never shared with third parties
+							and stays on your devices.
+						</p>
+
+						<h3 id="health-data-control">Keeping and deleting it</h3>
+						<p>
+							Sway keeps only your settings and your learned resting range, on
+							your phone and watch. We hold no copy of any health data, so there
+							is nothing for us to delete. To stop Sway&apos;s access, turn its
+							permissions off in Health Connect on Android or in the Health app on
+							iPhone. Deleting Sway removes everything it stored. Mindfulness
+							sessions or Mindful Minutes it saved stay in Health Connect or Apple
+							Health until you delete them there.
 						</p>
 					</section>
 

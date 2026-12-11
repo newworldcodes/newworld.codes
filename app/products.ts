@@ -221,7 +221,7 @@ export const products: Product[] = [
 			"Sway is a quiet place to slow down on iPhone, Apple Watch, Android and Wear OS. A soft light eases from side to side, a warm binaural drone hums beneath it, and a breath pacer slows you down, with every change fading in rather than snapping. Everything stays on your devices.",
 		status: "review",
 		platforms: ["iPhone", "Apple Watch", "Android", "Wear OS"],
-		price: { amount: "2.99", currency: "GBP" },
+		price: { amount: "4.99", currency: "GBP" },
 		category: "HealthApplication",
 		requirements: "iOS 18 or later · watchOS 11 or later · Android 11 or later · Wear OS 3 or later",
 		accent: "#a8c7b8",
