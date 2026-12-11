@@ -218,12 +218,12 @@ export const products: Product[] = [
 		name: "Sway",
 		tagline: "Bilateral light, soothing sound and breath, for when your body needs to settle.",
 		summary:
-			"Sway is a quiet place to slow down on iPhone and Apple Watch. A soft light eases from side to side, a warm binaural drone hums beneath it, and a breath pacer slows you down, with every change fading in rather than snapping. Everything stays on your devices.",
+			"Sway is a quiet place to slow down on iPhone, Apple Watch, Android and Wear OS. A soft light eases from side to side, a warm binaural drone hums beneath it, and a breath pacer slows you down, with every change fading in rather than snapping. Everything stays on your devices.",
 		status: "review",
-		platforms: ["iPhone", "Apple Watch"],
+		platforms: ["iPhone", "Apple Watch", "Android", "Wear OS"],
 		price: { amount: "2.99", currency: "GBP" },
 		category: "HealthApplication",
-		requirements: "iOS 18 or later · watchOS 11 or later",
+		requirements: "iOS 18 or later · watchOS 11 or later · Android 11 or later · Wear OS 3 or later",
 		accent: "#a8c7b8",
 		features: [
 			{
@@ -244,7 +244,11 @@ export const products: Product[] = [
 			},
 			{
 				title: "On your wrist",
-				body: "Follow the light or the breath on Apple Watch. If you choose, Sway can notice when your heart rate rises while you're resting and gently offer to pull you back. Every threshold is yours to tune.",
+				body: "Follow the light or the breath on Apple Watch or Wear OS. If you choose, Sway can notice when your heart rate rises while you're resting and gently offer to pull you back. Every threshold is yours to tune.",
+			},
+			{
+				title: "Flicker, if you want it",
+				body: "An optional mode that pulses the phone's light, to watch through closed eyes alongside the sound. It glides slowly from one rate to another, between 3 and 12 times a second, fades in and out, and can lock the binaural beat to the same rate. It stays hidden until you turn it on and read a photosensitivity notice.",
 			},
 			{
 				title: "No jolts",
@@ -261,12 +265,16 @@ export const products: Product[] = [
 				a: "They're recommended. Sway's binaural drone plays a slightly different tone in each ear, and the arpeggio moves between ears with the light, which only comes across fully on headphones.",
 			},
 			{
-				q: "Does Sway work with Apple Health?",
-				a: "Yes. With your permission it reads heart rate, heart rate variability, resting heart rate and respiratory rate to learn your resting range, and the watch app can save your time as Mindful Minutes. That data never leaves your devices.",
+				q: "Does Sway work with Apple Health or Health Connect?",
+				a: "Yes. With your permission it reads heart rate, heart rate variability, resting heart rate and respiratory rate from Apple Health on iPhone, or Health Connect on Android, to learn your resting range. It can also save your time as Mindful Minutes or mindfulness sessions. That data never leaves your devices.",
 			},
 			{
 				q: "What is flicker mode?",
-				a: "An optional mode that gently pulses the phone's light through closed eyes, between 3 and 12 times a second. It is off by default and comes with a photosensitivity note, because flashing light isn't suitable for people with photosensitive epilepsy.",
+				a: "An optional mode that gently pulses the phone's light through closed eyes, between 3 and 12 times a second, below the range most associated with photosensitive seizures. It is off by default and comes with a photosensitivity notice, because flashing light isn't suitable for people with photosensitive epilepsy. On Android it needs Android 13 or later and a phone whose light can dim.",
+			},
+			{
+				q: "Is Sway on Android?",
+				a: "Yes. Sway runs on Android phones and Wear OS watches, with the same light, sound, breath pacer and Pull me back as on iPhone and Apple Watch.",
 			},
 			{
 				q: "Is Sway a treatment or a therapy?",
@@ -274,12 +282,12 @@ export const products: Product[] = [
 			},
 		],
 		privacy:
-			"Sway collects no data. It has no account, no analytics and no network access, and the Apple Health data it reads never leaves your iPhone and Apple Watch.",
+			"Sway collects no data. It has no account, no analytics and no network access, and the health data it reads from Apple Health or Health Connect never leaves your phone and watch.",
 		screenshot: {
 			src: "/sway/header.jpg",
-			alt: "Sway on iPhone: the home screen, a session with the bilateral light and the pre-session settings, on a dark night-blue background.",
+			alt: "Sway on Android and iPhone: the sound settings, the home screen and a session with the bilateral light, on a dark night-blue background.",
 		},
-		dateModified: "2026-12-10",
+		dateModified: "2026-12-11",
 	},
 ];
 

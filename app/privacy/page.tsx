@@ -3,7 +3,7 @@ import Link from "next/link";
 import DocHeader from "../doc-header";
 import { breadcrumb, documentPage, EMAIL, jsonLdProps, LEGAL_NAME, SITE } from "../structured-data";
 
-const UPDATED = "2026-12-10";
+const UPDATED = "2026-12-11";
 const UPDATED_LABEL = "10 December 2026";
 
 const description =
@@ -89,26 +89,31 @@ export default function PrivacyPolicy() {
 						</p>
 						<p>
 							With your permission, Sway reads heart rate, heart rate variability,
-							resting heart rate and respiratory rate from Apple Health. On iPhone
-							it uses them to work out your usual resting range; on Apple Watch it
-							reads your live heart rate, only while you have started monitoring,
-							to notice when it rises while you are resting. To read live heart
-							rate, the watch runs a Mind &amp; Body workout session that is
-							discarded when you stop and never saved to Health. If you turn on
-							the setting, the watch saves your monitoring time to Health as
-							Mindful Minutes. You can change any of these permissions in the
-							Health app at any time.
+							resting heart rate and respiratory rate from Apple Health on iPhone,
+							or resting heart rate, heart rate variability and respiratory rate
+							from Health Connect on Android. On the phone it uses them to work out
+							your usual resting range. On Apple Watch or a Wear OS watch it reads
+							your live heart rate, only while you have started monitoring, to
+							notice when it rises while you are resting. To read live heart rate,
+							the watch runs a meditation or Mind &amp; Body workout session that is
+							discarded when you stop and never saved as a workout. If you turn on
+							the setting, Sway saves your monitoring time as Mindful Minutes in
+							Apple Health or as mindfulness sessions in Health Connect. You can
+							change any of these permissions at any time in the Health app on
+							iPhone or in Health Connect on Android.
 						</p>
 						<p>
 							Health data is used only on your devices to run Sway. It is never
 							used for advertising, never shared, and never stored anywhere but
-							your iPhone, your Apple Watch and Apple Health. Your settings and
-							your learned resting range stay on your device, and your iPhone and
-							Apple Watch exchange them and live heart rate directly through
-							Apple&apos;s Watch Connectivity framework.
+							your phone, your watch, and Apple Health or Health Connect. Your
+							settings and your learned resting range stay on your devices. Your
+							phone and watch exchange them, along with live heart rate, through
+							Apple&apos;s Watch Connectivity framework or Google Play services&apos;
+							Wearable Data Layer. The Android app has no internet permission, and
+							its backups and device transfer are turned off.
 						</p>
 						<p>
-							Flicker mode uses the iPhone&apos;s light. Sway never takes photos or
+							Flicker mode uses the phone&apos;s light. Sway never takes photos or
 							video and never uses the camera itself.
 						</p>
 
