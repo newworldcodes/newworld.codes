@@ -219,7 +219,9 @@ export const products: Product[] = [
 		tagline: "Bilateral light, soothing sound and breath, for when your body needs to settle.",
 		summary:
 			"Sway is a quiet place to slow down on iPhone, Apple Watch, Android and Wear OS. A soft light eases from side to side, a warm binaural drone hums beneath it, and a breath pacer slows you down, with every change fading in rather than snapping. Everything stays on your devices.",
-		status: "review",
+		status: "live",
+		appStoreId: "6845481581",
+		appStoreUrl: "https://apps.apple.com/gb/app/sway-bilateral-calm/id6845481581",
 		platforms: ["iPhone", "Apple Watch", "Android", "Wear OS"],
 		price: { amount: "4.99", currency: "GBP" },
 		category: "HealthApplication",
