@@ -23,8 +23,8 @@ export const metadata: Metadata = {
 const apps = [
 	{
 		name: "Melodist Composer",
-		status: "Available now · free",
-		body: "A tab editor for guitar, bass, ukulele and drums. It opens your Guitar Pro, MIDI and MusicXML files, plays every part back and keeps every version of a song. Free to download, with optional premium features.",
+		status: "Available now · free to start",
+		body: "A tab editor for guitar, bass, ukulele and drums. It opens your Guitar Pro, MIDI and MusicXML files, plays every part back and keeps every version of a song. Free for up to five songs, then £9.99 once for as many as you like. No subscription.",
 		href: `${site}/composer`,
 		released: true,
 	},
