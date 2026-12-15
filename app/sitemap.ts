@@ -1,5 +1,5 @@
 import type { MetadataRoute } from "next";
-import { hostedHere, products } from "./products";
+import { products } from "./products";
 import { SITE } from "./structured-data";
 
 export const dynamic = "force-static";
@@ -19,7 +19,7 @@ const pages: MetadataRoute.Sitemap = [
 export default function sitemap(): MetadataRoute.Sitemap {
 	return [
 		...pages,
-		...products.filter(hostedHere).map((p) => ({
+		...products.map((p) => ({
 			url: `${SITE}/${p.slug}`,
 			lastModified: p.dateModified,
 			changeFrequency: "monthly" as const,

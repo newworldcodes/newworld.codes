@@ -4,7 +4,6 @@ import Link from "next/link";
 import { notFound } from "next/navigation";
 import {
 	appStoreUrl,
-	hostedHere,
 	platformList,
 	priceLabel,
 	products,
@@ -22,15 +21,15 @@ import {
 	softwareApplication,
 } from "../structured-data";
 
-// Only products without a site of their own get a page here.
+// Products with customPage set have their own route instead.
 export const dynamicParams = false;
 
 export function generateStaticParams() {
-	return products.filter((p) => hostedHere(p) && !p.customPage).map((p) => ({ slug: p.slug }));
+	return products.filter((p) => !p.customPage).map((p) => ({ slug: p.slug }));
 }
 
 function find(slug: string) {
-	return products.filter(hostedHere).find((p) => p.slug === slug);
+	return products.find((p) => p.slug === slug);
 }
 
 export async function generateMetadata({

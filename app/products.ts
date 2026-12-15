@@ -65,6 +65,7 @@ export const products: Product[] = [
 			"https://apps.apple.com/gb/app/melodist-composer-tab-editor/id6757950909",
 		googlePlayId: "studio.melodist.composer",
 		website: "https://melodist.studio",
+		customPage: true,
 		accent: "#3b82f6",
 		features: [
 			{ title: "Tab editor", body: "Melodist Composer: guitar, bass, ukulele and drum tabs." },
@@ -81,7 +82,7 @@ export const products: Product[] = [
 		},
 		privacyUrl: "https://melodist.studio/privacy",
 		termsUrl: "https://melodist.studio/terms",
-		dateModified: "2026-12-10",
+		dateModified: "2026-12-15",
 	},
 	{
 		slug: "sway",
@@ -179,7 +180,8 @@ export const products: Product[] = [
 		// No storefront in the path, so visitors land in their own country's store.
 		appStoreUrl: "https://apps.apple.com/app/pacer-run-cadence/id6802674068",
 		// The Android app is built but its Play listing isn't public yet. Set
-		// googlePlayId: "codes.newworld.pacer" once it is, to show the badge.
+		// googlePlayId: "codes.newworld.pacer" once it is, to show the badge, and
+		// change the "Is Pacer on Android?" answer below.
 		category: "HealthApplication",
 		requirements:
 			"iOS 26.5 or later · watchOS 26.5 or later · Android 8.0 or later · Wear OS 3 or later",
@@ -221,7 +223,7 @@ export const products: Product[] = [
 			},
 			{
 				q: "Is Pacer on Android?",
-				a: "Yes. Pacer runs on Android phones and Wear OS watches, with the same cadence range, presets and sounds. On Android the haptic tap keeps going in your pocket with the screen off.",
+				a: "Coming soon. Pacer for Android phones and Wear OS watches is in review at Google Play. It has the same cadence range, presets and sounds, and the haptic tap keeps going in your pocket with the screen off.",
 			},
 			{
 				q: "What cadence should I run at?",
@@ -234,7 +236,7 @@ export const products: Product[] = [
 			src: "/pacer/header.jpg",
 			alt: "Pacer on Android, iPhone and Apple Watch, each showing 170 steps per minute, beside the gold running-figure icon on a navy background.",
 		},
-		dateModified: "2026-12-10",
+		dateModified: "2026-12-15",
 	},
 	{
 		slug: "md-book",
@@ -307,11 +309,9 @@ export function product(slug: string) {
 	return found;
 }
 
-/** Products with their own page on this site, rather than a sister site. */
-export const hostedHere = (p: Product) => !p.website;
-
+/** The product's page on this site. Sister sites are linked from there. */
 export function productUrl(p: Product) {
-	return p.website ?? `/${p.slug}`;
+	return `/${p.slug}`;
 }
 
 export function appStoreUrl(p: Product) {

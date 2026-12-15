@@ -62,10 +62,10 @@ export function softwareApplication(p: Product) {
 	const isMobile = p.platforms.some((x) => x !== "Mac");
 	return {
 		"@type": isMobile && !p.platforms.includes("Mac") ? "MobileApplication" : "SoftwareApplication",
-		"@id": `${absolute(productUrl(p))}#app`,
+		"@id": `${absolute(p.website ?? productUrl(p))}#app`,
 		name: p.name,
 		description: p.summary,
-		url: absolute(productUrl(p)),
+		url: absolute(p.website ?? productUrl(p)),
 		applicationCategory: p.category,
 		operatingSystem: os.join(", "),
 		...(p.requirements ? { softwareRequirements: p.requirements } : {}),

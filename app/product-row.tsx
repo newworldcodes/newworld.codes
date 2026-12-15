@@ -8,7 +8,6 @@ import { platformList, priceLabel, productUrl, statusLabel, type Product } from 
  */
 export default function ProductRow({ product: p }: { product: Product }) {
 	const href = productUrl(p);
-	const external = href.startsWith("http");
 	const live = p.status === "live";
 
 	return (
@@ -51,7 +50,7 @@ export default function ProductRow({ product: p }: { product: Product }) {
 						href={href}
 						className="type-label flex h-11 items-center border-b-[1.5px] border-accent pb-0.5 text-fg md:h-auto"
 					>
-						{external ? `${p.name} on ${new URL(href).hostname} →` : `${p.name} →`}
+						{p.name} →
 					</Link>
 					<p className="type-numeric text-slate">{platformList(p)}</p>
 				</div>

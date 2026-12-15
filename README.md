@@ -18,11 +18,11 @@ npm run deploy   # build and wrangler deploy
 Everything product-related comes from `app/products.ts`: the homepage rows,
 nav, footer, product pages, sitemap, `llms.txt` and the JSON-LD.
 
-- A product **with its own website** (`website` set) is listed and linked out.
-- A product **without one** gets a page at `/<slug>`, with an OG image,
-  structured data and FAQ.
+- Every product gets a page at `/<slug>`, with an OG image, structured data and
+  FAQ. Menus and lists link there, never straight to another site.
 - A product with `customPage` set has its own route instead of the shared page.
-  Sway does: `app/sway`. Its alternative headlines (`/sway/<angle>`) and
+  Melodist Studio does (`app/melodist-studio`), to introduce the apps before
+  handing over to melodist.studio. So does Sway (`app/sway`): its alternative headlines (`/sway/<angle>`) and
   customer quotes are in `app/sway/angles.ts`.
 - When an App Store listing goes live, set `appStoreId` (and `status: "live"`).
   That turns on the store badge and Safari's Smart App Banner.

@@ -135,7 +135,7 @@ export default function AboutPage() {
 						<p className="type-body leading-[1.7] text-muted">
 							I&apos;ve also been playing music for nearly 30 years, which is
 							where{" "}
-							<Link href="https://melodist.studio" className="inline-link">
+							<Link href="/melodist-studio" className="inline-link">
 								Melodist Studio
 							</Link>{" "}
 							came from. New World Code is where I build the tools I couldn&apos;t

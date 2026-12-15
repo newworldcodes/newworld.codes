@@ -8,6 +8,7 @@ import { appStoreUrl, googlePlayUrl, statusLabel, type Product } from "./product
 export default function StoreBadges({ product: p }: { product: Product }) {
 	const apple = appStoreUrl(p);
 	const google = googlePlayUrl(p);
+	const androidSoon = !google && p.platforms.includes("Android");
 	const macOnly = p.platforms.every((x) => x === "Mac");
 
 	if (!apple && !google) {
@@ -59,6 +60,11 @@ export default function StoreBadges({ product: p }: { product: Product }) {
 						className="h-12 w-auto"
 					/>
 				</a>
+			)}
+			{androidSoon && (
+				<p className="type-micro-sm inline-flex h-12 items-center rounded-md border border-dashed border-border-strong px-4 text-muted">
+					Coming soon to Google Play
+				</p>
 			)}
 		</div>
 	);
