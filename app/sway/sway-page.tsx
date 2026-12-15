@@ -107,6 +107,11 @@ export default function SwayPage({ angle }: { angle: Angle }) {
 									New World Code
 								</Link>
 							</p>
+							<p>
+								<a href="https://dav3.co/blog/building-sway" className="inline-link">
+									Read the full story on Dave&apos;s blog
+								</a>
+							</p>
 						</div>
 					</div>
 				</section>
