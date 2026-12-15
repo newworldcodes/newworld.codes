@@ -7,7 +7,7 @@ const UPDATED = "2026-12-10";
 const UPDATED_LABEL = "10 December 2026";
 
 const description =
-	"The terms for using apps from New World Code Ltd, including Pacer, Sway and MD Book: your licence, purchases and subscriptions through Apple and Google, refunds, your content, liability and governing law.";
+	"The terms for using apps from New World Code Ltd, including Sway, Pacer and MD Book: your licence, purchases and subscriptions through Apple and Google, refunds, your content, liability and governing law.";
 
 export const metadata: Metadata = {
 	title: "Terms of Use",

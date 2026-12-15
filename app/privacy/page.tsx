@@ -7,7 +7,7 @@ const UPDATED = "2026-12-11";
 const UPDATED_LABEL = "11 December 2026";
 
 const description =
-	"How New World Code Ltd handles your information across its apps and this website. Pacer, Sway and MD Book collect no data; Melodist Studio's apps keep your songs on your device. No app uses analytics or sells data.";
+	"How New World Code Ltd handles your information across its apps and this website. Sway, Pacer and MD Book collect no data; Melodist Studio's apps keep your songs on your device. No app uses analytics or sells data.";
 
 export const metadata: Metadata = {
 	title: "Privacy Policy",

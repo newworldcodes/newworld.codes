@@ -84,139 +84,6 @@ export const products: Product[] = [
 		dateModified: "2026-12-10",
 	},
 	{
-		slug: "md-book",
-		name: "MD Book",
-		tagline: "A Markdown book reader and editor for the Mac.",
-		summary:
-			"MD Book opens a folder of Markdown files and treats it as a book, with chapters, a table of contents and previous and next navigation. You can read it, edit it in a live WYSIWYG editor or in plain source, and export a chapter or the whole book to HTML, PDF or EPUB.",
-		status: "review",
-		platforms: ["Mac"],
-		category: "ProductivityApplication",
-		requirements: "macOS 15.6 or later",
-		accent: "#a855f7",
-		features: [
-			{
-				title: "Books, not just files",
-				body: "Open any folder of Markdown. If it has an mdBook SUMMARY.md, MD Book follows its chapters, parts and reading order; otherwise it uses the folder tree.",
-			},
-			{
-				title: "Edit how you like",
-				body: "A WYSIWYG editor that hides Markdown syntax until your cursor reaches it, a monospaced source editor, or the source beside a rendered preview.",
-			},
-			{
-				title: "Tables that fit",
-				body: "Wide tables wrap their cells to fit the window, and reformat into aligned source when you edit them.",
-			},
-			{
-				title: "Export to HTML, PDF and EPUB",
-				body: "Export one chapter or the whole book. HTML is a single self-contained file, and links between chapters become links within the book.",
-			},
-			{
-				title: "Search the whole book",
-				body: "Find in Project searches every file, ignoring case and accents, and jumps straight to the match.",
-			},
-			{
-				title: "Your files, untouched",
-				body: "Edits autosave to your own files, in the encoding they were written in. If another app changes a file, MD Book asks before overwriting anything.",
-			},
-		],
-		faqs: [
-			{
-				q: "What is MD Book?",
-				a: "MD Book is a Mac app for reading and editing books and documentation written in Markdown. It opens a folder, shows its chapters in a sidebar and lets you edit, search and export them.",
-			},
-			{
-				q: "Does MD Book work with mdBook projects?",
-				a: "Yes. It reads SUMMARY.md from the folder root, from book.toml's src setting or from src/, including numbered, nested and draft chapters and parts.",
-			},
-			{
-				q: "Which Markdown features does it support?",
-				a: "CommonMark and GitHub-flavoured Markdown, including tables, task lists, footnotes, inline and block maths, emoji shortcodes and syntax highlighting for around 20 languages.",
-			},
-			{
-				q: "Can I export to PDF or EPUB?",
-				a: "Yes. File, Export can save a chapter or a whole book as HTML, PDF or EPUB 3, and you can print from any chapter.",
-			},
-			{
-				q: "Does MD Book upload my documents?",
-				a: "No. MD Book has no account and no analytics. Your files stay where they are on your Mac.",
-			},
-		],
-		privacy:
-			"MD Book collects no data. Your files stay on your Mac. If a document links to an image on the web, the image is fetched directly from the site that hosts it.",
-		dateModified: "2026-11-19",
-	},
-	{
-		slug: "pacer",
-		name: "Pacer",
-		tagline: "A running cadence metronome for iPhone, Apple Watch and Android.",
-		summary:
-			"Pacer keeps your running cadence steady with a click and a haptic tap at the steps per minute you choose. It plays over your music or podcasts without pausing them, and keeps time on your wrist with Apple Watch or Wear OS.",
-		status: "live",
-		platforms: ["iPhone", "Apple Watch", "Android", "Wear OS"],
-		price: { amount: "1.99", currency: "GBP" },
-		appStoreId: "6802674068",
-		// No storefront in the path, so visitors land in their own country's store.
-		appStoreUrl: "https://apps.apple.com/app/pacer-run-cadence/id6802674068",
-		// The Android app is built but its Play listing isn't public yet. Set
-		// googlePlayId: "codes.newworld.pacer" once it is, to show the badge.
-		category: "HealthApplication",
-		requirements:
-			"iOS 26.5 or later · watchOS 26.5 or later · Android 8.0 or later · Wear OS 3 or later",
-		accent: "#f97316",
-		features: [
-			{
-				title: "Set your cadence",
-				body: "Type a pace or slide anywhere from 40 to 240 steps per minute, or tap a preset for 160, 170 or 180.",
-			},
-			{
-				title: "Plays over your music",
-				body: "The click mixes with Apple Music, Spotify, YouTube Music or a podcast instead of pausing it, and has its own volume.",
-			},
-			{
-				title: "Feel the beat",
-				body: "A haptic tap on every step, on your phone or your wrist, for when you'd rather not hear it.",
-			},
-			{
-				title: "On your wrist",
-				body: "The Apple Watch and Wear OS apps keep tapping with your wrist down, and stay in sync with your phone: change the pace on one and the other follows.",
-			},
-			{
-				title: "Know what to aim for",
-				body: "Rough targets for ground contact time and vertical oscillation at your chosen cadence, as a guide to your form.",
-			},
-		],
-		faqs: [
-			{
-				q: "What is Pacer?",
-				a: "Pacer is a metronome for runners. It clicks and taps at a steady number of steps per minute so you can hold or build your running cadence.",
-			},
-			{
-				q: "Will Pacer stop my music?",
-				a: "No. Pacer plays its click alongside Apple Music, Spotify, podcasts and other audio without pausing them.",
-			},
-			{
-				q: "Does Pacer work on Apple Watch?",
-				a: "Yes. The Apple Watch app taps on every beat, keeps running with your wrist down, and syncs pace, volume and start and stop with your iPhone.",
-			},
-			{
-				q: "Is Pacer on Android?",
-				a: "Yes. Pacer runs on Android phones and Wear OS watches, with the same cadence range, presets and sounds. On Android the haptic tap keeps going in your pocket with the screen off.",
-			},
-			{
-				q: "What cadence should I run at?",
-				a: "Many runners aim for around 170 to 180 steps per minute, but the right number depends on you. Pacer's presets of 160, 170 and 180 are a starting point.",
-			},
-		],
-		privacy:
-			"Pacer collects no data. It needs no account, has no analytics, and your phone and watch share only your settings, through Apple's or Google's own watch connection.",
-		screenshot: {
-			src: "/pacer/header.jpg",
-			alt: "Pacer on Android, iPhone and Apple Watch, each showing 170 steps per minute, beside the gold running-figure icon on a navy background.",
-		},
-		dateModified: "2026-12-10",
-	},
-	{
 		slug: "sway",
 		name: "Sway",
 		tagline: "Bilateral light, soothing sound and breath, for when your body needs to settle.",
@@ -298,6 +165,139 @@ export const products: Product[] = [
 			alt: "Sway on Android and iPhone: the sound settings, the home screen and a session with the bilateral light, on a dark night-blue background.",
 		},
 		dateModified: "2026-12-15",
+	},
+	{
+		slug: "pacer",
+		name: "Pacer",
+		tagline: "A running cadence metronome for iPhone, Apple Watch and Android.",
+		summary:
+			"Pacer keeps your running cadence steady with a click and a haptic tap at the steps per minute you choose. It plays over your music or podcasts without pausing them, and keeps time on your wrist with Apple Watch or Wear OS.",
+		status: "live",
+		platforms: ["iPhone", "Apple Watch", "Android", "Wear OS"],
+		price: { amount: "1.99", currency: "GBP" },
+		appStoreId: "6802674068",
+		// No storefront in the path, so visitors land in their own country's store.
+		appStoreUrl: "https://apps.apple.com/app/pacer-run-cadence/id6802674068",
+		// The Android app is built but its Play listing isn't public yet. Set
+		// googlePlayId: "codes.newworld.pacer" once it is, to show the badge.
+		category: "HealthApplication",
+		requirements:
+			"iOS 26.5 or later · watchOS 26.5 or later · Android 8.0 or later · Wear OS 3 or later",
+		accent: "#f97316",
+		features: [
+			{
+				title: "Set your cadence",
+				body: "Type a pace or slide anywhere from 40 to 240 steps per minute, or tap a preset for 160, 170 or 180.",
+			},
+			{
+				title: "Plays over your music",
+				body: "The click mixes with Apple Music, Spotify, YouTube Music or a podcast instead of pausing it, and has its own volume.",
+			},
+			{
+				title: "Feel the beat",
+				body: "A haptic tap on every step, on your phone or your wrist, for when you'd rather not hear it.",
+			},
+			{
+				title: "On your wrist",
+				body: "The Apple Watch and Wear OS apps keep tapping with your wrist down, and stay in sync with your phone: change the pace on one and the other follows.",
+			},
+			{
+				title: "Know what to aim for",
+				body: "Rough targets for ground contact time and vertical oscillation at your chosen cadence, as a guide to your form.",
+			},
+		],
+		faqs: [
+			{
+				q: "What is Pacer?",
+				a: "Pacer is a metronome for runners. It clicks and taps at a steady number of steps per minute so you can hold or build your running cadence.",
+			},
+			{
+				q: "Will Pacer stop my music?",
+				a: "No. Pacer plays its click alongside Apple Music, Spotify, podcasts and other audio without pausing them.",
+			},
+			{
+				q: "Does Pacer work on Apple Watch?",
+				a: "Yes. The Apple Watch app taps on every beat, keeps running with your wrist down, and syncs pace, volume and start and stop with your iPhone.",
+			},
+			{
+				q: "Is Pacer on Android?",
+				a: "Yes. Pacer runs on Android phones and Wear OS watches, with the same cadence range, presets and sounds. On Android the haptic tap keeps going in your pocket with the screen off.",
+			},
+			{
+				q: "What cadence should I run at?",
+				a: "Many runners aim for around 170 to 180 steps per minute, but the right number depends on you. Pacer's presets of 160, 170 and 180 are a starting point.",
+			},
+		],
+		privacy:
+			"Pacer collects no data. It needs no account, has no analytics, and your phone and watch share only your settings, through Apple's or Google's own watch connection.",
+		screenshot: {
+			src: "/pacer/header.jpg",
+			alt: "Pacer on Android, iPhone and Apple Watch, each showing 170 steps per minute, beside the gold running-figure icon on a navy background.",
+		},
+		dateModified: "2026-12-10",
+	},
+	{
+		slug: "md-book",
+		name: "MD Book",
+		tagline: "A Markdown book reader and editor for the Mac.",
+		summary:
+			"MD Book opens a folder of Markdown files and treats it as a book, with chapters, a table of contents and previous and next navigation. You can read it, edit it in a live WYSIWYG editor or in plain source, and export a chapter or the whole book to HTML, PDF or EPUB.",
+		status: "review",
+		platforms: ["Mac"],
+		category: "ProductivityApplication",
+		requirements: "macOS 15.6 or later",
+		accent: "#a855f7",
+		features: [
+			{
+				title: "Books, not just files",
+				body: "Open any folder of Markdown. If it has an mdBook SUMMARY.md, MD Book follows its chapters, parts and reading order; otherwise it uses the folder tree.",
+			},
+			{
+				title: "Edit how you like",
+				body: "A WYSIWYG editor that hides Markdown syntax until your cursor reaches it, a monospaced source editor, or the source beside a rendered preview.",
+			},
+			{
+				title: "Tables that fit",
+				body: "Wide tables wrap their cells to fit the window, and reformat into aligned source when you edit them.",
+			},
+			{
+				title: "Export to HTML, PDF and EPUB",
+				body: "Export one chapter or the whole book. HTML is a single self-contained file, and links between chapters become links within the book.",
+			},
+			{
+				title: "Search the whole book",
+				body: "Find in Project searches every file, ignoring case and accents, and jumps straight to the match.",
+			},
+			{
+				title: "Your files, untouched",
+				body: "Edits autosave to your own files, in the encoding they were written in. If another app changes a file, MD Book asks before overwriting anything.",
+			},
+		],
+		faqs: [
+			{
+				q: "What is MD Book?",
+				a: "MD Book is a Mac app for reading and editing books and documentation written in Markdown. It opens a folder, shows its chapters in a sidebar and lets you edit, search and export them.",
+			},
+			{
+				q: "Does MD Book work with mdBook projects?",
+				a: "Yes. It reads SUMMARY.md from the folder root, from book.toml's src setting or from src/, including numbered, nested and draft chapters and parts.",
+			},
+			{
+				q: "Which Markdown features does it support?",
+				a: "CommonMark and GitHub-flavoured Markdown, including tables, task lists, footnotes, inline and block maths, emoji shortcodes and syntax highlighting for around 20 languages.",
+			},
+			{
+				q: "Can I export to PDF or EPUB?",
+				a: "Yes. File, Export can save a chapter or a whole book as HTML, PDF or EPUB 3, and you can print from any chapter.",
+			},
+			{
+				q: "Does MD Book upload my documents?",
+				a: "No. MD Book has no account and no analytics. Your files stay where they are on your Mac.",
+			},
+		],
+		privacy:
+			"MD Book collects no data. Your files stay on your Mac. If a document links to an image on the web, the image is fetched directly from the site that hosts it.",
+		dateModified: "2026-11-19",
 	},
 ];
 
