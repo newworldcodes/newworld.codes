@@ -222,6 +222,7 @@ export const products: Product[] = [
 		status: "live",
 		appStoreId: "6845481581",
 		appStoreUrl: "https://apps.apple.com/gb/app/sway-bilateral-calm/id6845481581",
+		googlePlayId: "codes.newworld.sway",
 		platforms: ["iPhone", "Apple Watch", "Android", "Wear OS"],
 		price: { amount: "4.99", currency: "GBP" },
 		category: "HealthApplication",
@@ -289,7 +290,7 @@ export const products: Product[] = [
 			src: "/sway/header.jpg",
 			alt: "Sway on Android and iPhone: the sound settings, the home screen and a session with the bilateral light, on a dark night-blue background.",
 		},
-		dateModified: "2026-12-11",
+		dateModified: "2026-12-15",
 	},
 ];
 
