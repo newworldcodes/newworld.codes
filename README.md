@@ -21,6 +21,9 @@ nav, footer, product pages, sitemap, `llms.txt` and the JSON-LD.
 - A product **with its own website** (`website` set) is listed and linked out.
 - A product **without one** gets a page at `/<slug>`, with an OG image,
   structured data and FAQ.
+- A product with `customPage` set has its own route instead of the shared page.
+  Sway does: `app/sway`. Its alternative headlines (`/sway/<angle>`) and
+  customer quotes are in `app/sway/angles.ts`.
 - When an App Store listing goes live, set `appStoreId` (and `status: "live"`).
   That turns on the store badge and Safari's Smart App Banner.
 - Add a section to `app/privacy/page.tsx` for any new app before release.

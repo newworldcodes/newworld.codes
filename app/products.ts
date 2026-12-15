@@ -29,12 +29,15 @@ export type Product = {
 	appStoreId?: string;
 	appStoreUrl?: string;
 	googlePlayId?: string;
+	/** Has its own route in app/<slug> instead of the shared product page. */
+	customPage?: boolean;
 	/** The product's own website, when it has one. */
 	website?: string;
 	/** Minimum OS, shown on the product page. */
 	requirements?: string;
 	accent: string;
-	features: { title: string; body: string }[];
+	/** `headline` is the benefit-led line, for pages that lead with one. */
+	features: { title: string; headline?: string; body: string }[];
 	faqs: { q: string; a: string }[];
 	/** What the app does with your data, in a sentence. Detail is in /privacy. */
 	privacy: string;
@@ -221,8 +224,10 @@ export const products: Product[] = [
 			"Sway is a quiet place to slow down on iPhone, Apple Watch, Android and Wear OS. A soft light eases from side to side, a warm binaural drone hums beneath it, and a breath pacer slows you down, with every change fading in rather than snapping. Everything stays on your devices.",
 		status: "live",
 		appStoreId: "6845481581",
-		appStoreUrl: "https://apps.apple.com/gb/app/sway-bilateral-calm/id6845481581",
+		// No storefront in the path, so visitors land in their own country's store.
+		appStoreUrl: "https://apps.apple.com/app/sway-bilateral-calm/id6845481581",
 		googlePlayId: "codes.newworld.sway",
+		customPage: true,
 		platforms: ["iPhone", "Apple Watch", "Android", "Wear OS"],
 		price: { amount: "4.99", currency: "GBP" },
 		category: "HealthApplication",
@@ -231,37 +236,39 @@ export const products: Product[] = [
 		features: [
 			{
 				title: "Bilateral light",
-				body: "A glowing orb eases left and right at the pace you choose. Use sets to follow it for 30 to 60 seconds, let it fade, and tap to bring it back when you're ready.",
+				headline: "A light to rest your eyes on.",
+				body: "A soft glowing orb moves from side to side at the pace you set. Use sets to follow it for 30 to 60 seconds, let it fade, and tap to bring it back when you're ready.",
 			},
 			{
 				title: "Sound that fits",
-				body: "Pick a key and a mode, from warm and grounded to open and bright. A binaural drone, a deep bass note, overtones and a soft arpeggio all follow, drifting from ear to ear in time with the light.",
+				headline: "Sound to sink into, in a key you choose.",
+				body: "A warm drone, a deep bass note, overtones and a soft arpeggio that drifts from ear to ear in time with the light. Pick the key and mode you like. Headphones recommended.",
 			},
 			{
 				title: "Breath pacer",
-				body: "A calm guide at around five and a half breaths a minute, on its own or woven into a session.",
+				headline: "A breath to follow, so you don't have to count.",
+				body: "A gentle guide at around five and a half breaths a minute, on its own or inside a session.",
 			},
 			{
 				title: "Pull me back",
-				body: "One tap slows the light, lowers the sound and eases your breath, all together and all gradually.",
+				headline: "One tap to slow everything down.",
+				body: "Pull me back gradually slows the light, lowers the sound and eases the breath pacer, all together. It's there for when you don't want to fiddle with settings.",
 			},
 			{
 				title: "On your wrist",
-				body: "Follow the light or the breath on Apple Watch or Wear OS. If you choose, Sway can notice when your heart rate rises while you're resting and gently offer to pull you back. Every threshold is yours to tune.",
-			},
-			{
-				title: "Flicker, if you want it",
-				body: "An optional mode that pulses the phone's light, to watch through closed eyes alongside the sound. It glides slowly from one rate to another, between 3 and 12 times a second, fades in and out, and can lock the binaural beat to the same rate. It stays hidden until you turn it on and read a photosensitivity notice.",
+				headline: "A nudge from your watch, if you want one.",
+				body: "Follow the light or the breath on Apple Watch or Wear OS. If you choose, Sway can notice when your heart rate rises while you're still and offer to slow things down. The thresholds are yours to set. It isn't health monitoring.",
 			},
 			{
 				title: "No jolts",
-				body: "Every change fades. Nothing stops suddenly, snaps or flashes at you, so it never pulls you out of where you are.",
+				headline: "Nothing jolts you.",
+				body: "Light, sound and breath all fade in and out. The one exception is flicker mode, which flashes by design and stays off unless you turn it on.",
 			},
 		],
 		faqs: [
 			{
 				q: "What is Sway?",
-				a: "Sway is an iPhone and Apple Watch app for slowing down. It combines a slow side-to-side light, a soft layered sound and a breath pacer, which you can use together or on their own.",
+				a: "Sway is an app for slowing down, on iPhone, Apple Watch, Android and Wear OS. It combines a slow side-to-side light, a soft layered sound and a breath pacer, which you can use together or on their own.",
 			},
 			{
 				q: "Do I need headphones?",
@@ -273,7 +280,7 @@ export const products: Product[] = [
 			},
 			{
 				q: "What is flicker mode?",
-				a: "An optional mode that gently pulses the phone's light through closed eyes, between 3 and 12 times a second, below the range most associated with photosensitive seizures. It is off by default and comes with a photosensitivity notice, because flashing light isn't suitable for people with photosensitive epilepsy. On Android it needs Android 13 or later and a phone whose light can dim.",
+				a: "An optional mode that flashes the phone's light, for use through closed eyes, between 3 and 12 times a second. Flashing light can trigger seizures in people with photosensitive epilepsy, sometimes with no history of it. Don't use it if you or a close family member have had seizures, or if you're under 18. It is off by default, and the app asks you to confirm a safety notice before it appears. On Android it needs Android 13 or later and a phone whose light can dim.",
 			},
 			{
 				q: "Is Sway on Android?",

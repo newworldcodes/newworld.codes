@@ -26,7 +26,7 @@ import {
 export const dynamicParams = false;
 
 export function generateStaticParams() {
-	return products.filter(hostedHere).map((p) => ({ slug: p.slug }));
+	return products.filter((p) => hostedHere(p) && !p.customPage).map((p) => ({ slug: p.slug }));
 }
 
 function find(slug: string) {
