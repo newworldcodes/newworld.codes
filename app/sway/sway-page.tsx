@@ -172,7 +172,7 @@ export default function SwayPage({ angle }: { angle: Angle }) {
 								{priceLabel(p)}. Once. That&apos;s it.
 							</h2>
 							<p className="type-title max-w-[560px] leading-[1.6]">
-								No free trial that bills you later. Pay once and it&apos;s yours. We think
+								No free trial that bills you later. Pay once and it&apos;s yours. I think
 								that&apos;s how this should work.
 							</p>
 							<p className="type-body">UK price. Your store shows it in your own currency.</p>

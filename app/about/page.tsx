@@ -175,7 +175,7 @@ export default function AboutPage() {
 			{/* What */}
 			<section className="border-t border-border bg-surface-alt">
 				<div className="mx-auto grid w-full max-w-[1440px] gap-4 px-4 py-7 md:grid-cols-[220px_minmax(0,1fr)] md:gap-12 md:px-12 md:py-14">
-					<h2 className="type-micro text-muted md:pt-2">What we make</h2>
+					<h2 className="type-micro text-muted md:pt-2">What I make</h2>
 					<ul className="flex max-w-[760px] flex-col gap-4">
 						{products.map((p) => (
 							<li key={p.slug} className="type-body leading-[1.7] text-muted">
@@ -193,7 +193,7 @@ export default function AboutPage() {
 			{/* How */}
 			<section className="border-t border-border">
 				<div className="mx-auto grid w-full max-w-[1440px] gap-4 px-4 py-7 md:grid-cols-[220px_minmax(0,1fr)] md:gap-12 md:px-12 md:py-14">
-					<h2 className="type-micro text-muted md:pt-2">How we build</h2>
+					<h2 className="type-micro text-muted md:pt-2">How I build</h2>
 					<ul className="grid max-w-[760px] gap-x-12 gap-y-6 md:grid-cols-2">
 						{principles.map((item) => (
 							<li key={item.title} className="flex flex-col gap-1.5">

@@ -23,7 +23,7 @@ export const metadata: Metadata = {
 const faqs = [
 	{
 		q: "How do I contact support?",
-		a: `Email ${EMAIL}. Tell us which app and device you're using, and what happened. We usually reply within two working days.`,
+		a: `Email ${EMAIL}. Tell me which app and device you're using, and what happened. I usually reply within two working days.`,
 	},
 	{
 		q: "How do I restore a purchase?",
@@ -43,7 +43,7 @@ const faqs = [
 	},
 	{
 		q: "Do I need an account?",
-		a: "No. None of our apps need an account, which also means we can't look anything up for you. Your work is on your device.",
+		a: "No. None of my apps need an account, which also means I can't look anything up for you. Your work is on your device.",
 	},
 ];
 
@@ -68,11 +68,10 @@ export default function Support() {
 			<div className="mx-auto w-full max-w-[1440px] px-4 pb-16 md:px-12">
 				<div className="doc">
 					<section>
-						<h2 id="contact">Contact us</h2>
+						<h2 id="contact">Contact me</h2>
 						<p>
-							Email <a href={`mailto:${EMAIL}`}>{EMAIL}</a>. Every message is read
-							and answered by the person who built the app, usually within two
-							working days.
+							Email <a href={`mailto:${EMAIL}`}>{EMAIL}</a>. I read and
+							answer every message myself, usually within two working days.
 						</p>
 					</section>
 
@@ -112,7 +111,7 @@ export default function Support() {
 					<section>
 						<h2 id="legal">Privacy and terms</h2>
 						<p>
-							Read how we handle your information in the{" "}
+							Read how New World Code handles your information in the{" "}
 							<Link href="/privacy">privacy policy</Link>, and the{" "}
 							<Link href="/terms">terms of use</Link> for each app.
 						</p>

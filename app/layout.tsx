@@ -201,7 +201,7 @@ export default function RootLayout({
 							<div className="flex flex-col gap-3">
 								<h2 className="type-micro-sm text-muted">Contact</h2>
 								<a href={`mailto:${EMAIL}`} className={footerLink}>
-									Email us
+									Email me
 								</a>
 								<a href={FOUNDER_LINKS.companyGithub} rel="me noopener" className={footerLink}>
 									GitHub

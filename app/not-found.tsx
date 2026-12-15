@@ -17,7 +17,7 @@ export default function NotFound() {
 						There&apos;s nothing at this address.
 					</h1>
 					<p className="type-title max-w-[680px] leading-[1.5] text-muted">
-						The page may have moved, or the link may be wrong. Our apps are
+						The page may have moved, or the link may be wrong. My apps are
 						listed below, or you can start again from the home page.
 					</p>
 					<div className="flex flex-col gap-2.5 md:flex-row md:items-center md:gap-3">

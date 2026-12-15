@@ -29,7 +29,7 @@ const principles = [
 	{
 		label: "01 · private",
 		title: "No accounts, no tracking",
-		body: "Our apps work without signing up, and what you make stays on your device. None of them use analytics to watch how you use them.",
+		body: "My apps work without signing up, and what you make stays on your device. None of them use analytics to watch how you use them.",
 	},
 	{
 		label: "02 · native",
@@ -92,8 +92,8 @@ export default function Home() {
 							Small, focused apps for the devices you already carry.
 						</h1>
 						<p className="type-title max-w-[720px] leading-[1.5] text-muted">
-							New World Code is an independent software company in the United
-							Kingdom. We make {products.map((p) => p.name).join(", ").replace(/, ([^,]*)$/, " and $1")}:
+							I&apos;m Dave Mackintosh, and New World Code is my one-person software
+							company in the United Kingdom. I make {products.map((p) => p.name).join(", ").replace(/, ([^,]*)$/, " and $1")}:
 							apps for iPhone, iPad, Apple Watch, Mac and Android that do one job
 							well, without accounts or tracking.
 						</p>
@@ -102,13 +102,13 @@ export default function Home() {
 								href="#products"
 								className="type-label flex h-12 items-center justify-center rounded-md bg-accent px-3.5 text-accent-fg shadow-[var(--shadow-accent)] transition hover:brightness-105 active:brightness-95 md:h-auto md:py-3"
 							>
-								See our apps
+								See my apps
 							</Link>
 							<Link
 								href="/about"
 								className="type-label flex h-12 items-center justify-center rounded-md border border-border px-3.5 text-fg transition-colors hover:bg-surface md:h-auto md:py-3"
 							>
-								Who we are
+								Who I am
 							</Link>
 						</div>
 					</div>
