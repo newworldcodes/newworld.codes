@@ -33,6 +33,8 @@ export type Product = {
 	customPage?: boolean;
 	/** The product's own website, when it has one. */
 	website?: string;
+	/** Its own support page, when it has one. Otherwise support is the product's page here. */
+	supportUrl?: string;
 	/** Minimum OS, shown on the product page. */
 	requirements?: string;
 	accent: string;
@@ -65,6 +67,7 @@ export const products: Product[] = [
 			"https://apps.apple.com/gb/app/melodist-composer-tab-editor/id6757950909",
 		googlePlayId: "studio.melodist.composer",
 		website: "https://melodist.studio",
+		supportUrl: "https://melodist.studio/support",
 		customPage: true,
 		accent: "#3b82f6",
 		features: [
@@ -95,6 +98,8 @@ export const products: Product[] = [
 		// No storefront in the path, so visitors land in their own country's store.
 		appStoreUrl: "https://apps.apple.com/app/sway-bilateral-calm/id6845481581",
 		googlePlayId: "codes.newworld.sway",
+		// The slash matches the "#app" id in that site's own structured data.
+		website: "https://sway-binaural.com/",
 		customPage: true,
 		platforms: ["iPhone", "Apple Watch", "Android", "Wear OS"],
 		price: { amount: "4.99", currency: "GBP" },
@@ -165,7 +170,7 @@ export const products: Product[] = [
 			src: "/sway/header.jpg",
 			alt: "Sway on Android and iPhone: the sound settings, the home screen and a session with the bilateral light, on a dark night-blue background.",
 		},
-		dateModified: "2026-12-15",
+		dateModified: "2026-12-16",
 	},
 	{
 		slug: "pacer",

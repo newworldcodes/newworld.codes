@@ -27,6 +27,8 @@ const promises = [
 
 export default function SwayPage({ angle }: { angle: Angle }) {
 	const p = product("sway");
+	const site = p.website!;
+	const host = new URL(site).hostname;
 
 	return (
 		<div style={{ "--accent": p.accent } as React.CSSProperties}>
@@ -49,6 +51,11 @@ export default function SwayPage({ angle }: { angle: Angle }) {
 						</h1>
 						<p className="type-title max-w-[620px] leading-[1.5] text-muted">{angle.subhead}</p>
 						<StoreBadges product={p} />
+						<p className="type-body">
+							<a href={site} className="inline-link">
+								See more at {host} →
+							</a>
+						</p>
 					</div>
 					<div className={styles.night} aria-hidden="true">
 						<div className={styles.track}>
@@ -128,6 +135,28 @@ export default function SwayPage({ angle }: { angle: Angle }) {
 								</li>
 							))}
 						</ul>
+					</div>
+				</section>
+
+				{/* Sway's own site */}
+				<section className="border-t border-border">
+					<div className={`${band} grid items-center gap-6 lg:grid-cols-2 lg:gap-16`}>
+						<h2 className="type-display-md md:type-display-lg text-balance text-fg">
+							Sway has its own site.
+						</h2>
+						<div className="flex flex-col items-start gap-5">
+							<p className="type-title max-w-[620px] leading-[1.6] text-muted">
+								It&apos;s the best place to see what&apos;s new. Version 1.1 adds slowly
+								opening pictures behind the light, sessions you can keep or share as a link,
+								and one quiet reminder a day if you&apos;d like it.
+							</p>
+							<a
+								href={site}
+								className="type-label flex h-12 items-center justify-center rounded-md bg-fg px-5 text-bg transition-opacity hover:opacity-85"
+							>
+								Continue to {host} →
+							</a>
+						</div>
 					</div>
 				</section>
 

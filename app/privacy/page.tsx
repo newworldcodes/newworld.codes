@@ -3,8 +3,8 @@ import Link from "next/link";
 import DocHeader from "../doc-header";
 import { breadcrumb, documentPage, EMAIL, jsonLdProps, LEGAL_NAME, SITE } from "../structured-data";
 
-const UPDATED = "2026-12-11";
-const UPDATED_LABEL = "11 December 2026";
+const UPDATED = "2026-12-16";
+const UPDATED_LABEL = "16 December 2026";
 
 const description =
 	"How New World Code Ltd handles your information across its apps and this website. Sway, Pacer and MD Book collect no data; Melodist Studio's apps keep your songs on your device. No app uses analytics or sells data.";
@@ -114,6 +114,13 @@ export default function PrivacyPolicy() {
 							its backups and device transfer are turned off.
 						</p>
 						<p>
+							Sessions you choose to keep, the way you set up each picture, and
+							your reminder time stay on your phone. The reminder is a
+							notification the phone makes itself. If you share a session, the link
+							contains that session&apos;s settings and any name you gave it, and
+							nothing else about you. It goes only where you send it.
+						</p>
+						<p>
 							Flicker mode uses the phone&apos;s light. Sway never takes photos or
 							video and never uses the camera itself.
 						</p>
@@ -206,8 +213,9 @@ export default function PrivacyPolicy() {
 
 						<h3 id="health-data-control">Keeping and deleting it</h3>
 						<p>
-							Sway keeps only your settings and your learned resting range, on
-							your phone and watch. We hold no copy of any health data, so there
+							Sway keeps your settings and your learned resting range on your
+							phone and watch, and any sessions you kept and your reminder time on
+							your phone. We hold no copy of any health data, so there
 							is nothing for us to delete. To stop Sway&apos;s access, turn its
 							permissions off in Health Connect on Android or in the Health app on
 							iPhone. Deleting Sway removes everything it stored. Mindfulness

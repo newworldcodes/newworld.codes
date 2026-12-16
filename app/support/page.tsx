@@ -81,10 +81,10 @@ export default function Support() {
 							{products.map((p) => (
 								<li key={p.slug}>
 									<strong>{p.name}</strong>:{" "}
-									{p.website ? (
+									{p.supportUrl ? (
 										<>
-											see <a href={`${new URL(p.website).origin}/support`}>
-												{new URL(p.website).hostname}/support
+											see <a href={p.supportUrl}>
+												{p.supportUrl.replace("https://", "")}
 											</a>
 										</>
 									) : (
